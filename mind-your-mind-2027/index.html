@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mind your Mind 2027 · The Vivekananda Way</title>
+<base target="_blank">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#243B57;--navy-2:#3B5B7E;--navy-deep:#1A2A40;--saffron:#E8730C;--saffron-ink:#B5450B;--gold:#F2A03D;--white:#FFFCF7;--ink:#241A12;--muted:#6E5D4C;--rule:#EBDFCE;--mist:#FBF3E7;
+--serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--max:1200px;--ease:cubic-bezier(.2,.7,.2,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--white)}
+body{font-family:var(--sans);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+html.in-frame,html.in-frame body{overflow:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--navy);letter-spacing:-.01em;line-height:1.15;text-wrap:balance}
+em{font-style:italic;font-weight:500;color:var(--saffron-ink)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron-ink)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--saffron)}
+.sec{padding:96px 0}.mist{background:var(--mist)}
+.s-head{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-bottom:46px;flex-wrap:wrap}
+.s-head h2{font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin-top:16px;max-width:760px}
+.s-head p{max-width:440px;font-size:16.5px;color:var(--muted)}
+.prose p{font-size:17px;line-height:1.85}.prose p+p{margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:15px;padding:14px 26px;border:2px solid var(--navy);color:var(--navy);background:transparent;cursor:pointer;border-radius:999px;transition:background .2s,color .2s,border-color .2s}
+.btn .ar{transition:transform .2s var(--ease)}.btn:hover{background:var(--navy);color:#fff}.btn:hover .ar{transform:translateX(4px)}
+.link{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;color:var(--navy);border-bottom:2px solid var(--saffron);align-self:flex-start}
+.mym-cat,.mym-round,.mym-prep a.pc,.mym-prep .pc,.mym-get{border-radius:16px}
+.mym-cat{overflow:hidden}
+@media(max-width:640px){.wrap{padding:0 20px}.sec{padding:68px 0}}
+</style>
+<style>
+.mym{--teal:#0E9F9A;--teal-2:#22B8B0;--lake:#0E3D3F;--sun:#FFB347;--cream:#FFF6E3;--rust:#B5450B;--olive:#5E7F3A}
+/* hero: sunrise over a still lake, as on the posters */
+.mym-hero{position:relative;overflow:hidden;background:radial-gradient(circle at 72% 78%,#FFD27A 0,#FFE3A8 16%,#FFEFCF 32%,var(--cream) 52%);padding:34px 0 0}
+.mym-hero::before{content:"";position:absolute;left:72%;top:78%;width:1500px;height:1500px;transform:translate(-50%,-50%);border-radius:50%;background:repeating-radial-gradient(circle,rgba(255,179,71,.0) 0 90px,rgba(255,179,71,.12) 90px 92px);pointer-events:none}
+.mym-hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-bottom:70px}
+.mym-hero .crumbs{grid-column:1/-1}
+.mym-kick{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lake)}
+.mym-kick b{color:var(--rust)}
+.mym-title{margin-top:16px;font-family:var(--serif);line-height:.92;color:var(--lake)}
+.mym-title .m1{display:block;font-size:clamp(64px,9vw,118px);font-weight:600;color:var(--teal);letter-spacing:-.02em}
+.mym-title .yr{display:flex;align-items:center;gap:14px;font-size:clamp(24px,2.6vw,34px);font-style:italic;font-weight:500;color:var(--rust);margin:6px 0}
+.mym-title .yr::before,.mym-title .yr::after{content:"";height:2px;width:46px;background:var(--rust);opacity:.6}
+.mym-title .m2{display:block;font-size:clamp(64px,9vw,118px);font-weight:600;color:var(--olive);letter-spacing:-.02em}
+.mym-title .y27{display:inline-block;margin-top:10px;font-family:var(--sans);font-weight:700;font-size:clamp(30px,3.4vw,44px);letter-spacing:.06em;color:var(--lake)}
+.mym-tag{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.3vw,30px);color:var(--rust);line-height:1.3}
+.mym-tags{margin-top:14px;display:flex;gap:14px;font-weight:700;color:var(--rust);font-size:15px}
+.mym-count{margin-top:28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.mym-count .lbl{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lake)}
+.mym-count .cells{display:flex;gap:8px}
+.mym-count .cells div{min-width:64px;background:var(--lake);color:#fff;text-align:center;padding:8px 6px 6px;border-radius:10px}
+.mym-count .cells b{display:block;font:700 26px/1.1 var(--sans);font-variant-numeric:tabular-nums}
+.mym-count .cells span{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.mym-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn-mym{background:linear-gradient(180deg,#EE7A2C,var(--rust));border:0;color:#fff;border-radius:999px;padding:16px 30px;box-shadow:0 10px 24px -10px rgba(181,69,11,.7)}
+.btn-mym:hover{background:var(--lake);color:#fff}
+.btn-ghost{border-radius:999px;border-color:var(--lake);color:var(--lake)}
+.btn-ghost:hover{background:var(--lake);color:#fff}
+.mym-poster{position:relative;justify-self:center;max-width:430px;width:100%}
+.mym-poster img{width:100%;border-radius:14px;box-shadow:0 30px 60px -24px rgba(14,61,63,.55);transform:rotate(2deg);transition:transform .4s var(--ease);cursor:zoom-in}
+.mym-poster img:hover{transform:rotate(0) scale(1.02)}
+.mym-lake{position:relative;height:70px;background:linear-gradient(180deg,var(--teal-2),var(--teal));}
+.mym-lake::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 13px,rgba(255,255,255,.18) 13px 14px)}
+.mym-lake::after{content:"";position:absolute;left:50%;top:-1px;width:min(900px,90%);height:46px;transform:translateX(-50%);border-radius:0 0 50% 50%;border:2px solid rgba(255,255,255,.28);border-top:0}
+/* facts strip */
+.mym-facts{background:var(--lake);color:#fff;padding:0 0 46px}
+.mym-facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.mym-facts div.f{padding:30px 24px 0;border-left:1px solid rgba(255,255,255,.12)}
+.mym-facts div.f:first-child{border-left:0;padding-left:0}
+.mym-facts span{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#7FD6CF}
+.mym-facts b{display:block;margin-top:8px;font:600 26px/1.2 var(--serif);color:#FFD27A}
+.mym-facts small{display:block;margin-top:4px;font-size:14px;color:rgba(255,255,255,.75)}
+/* video + why */
+.mym-watch{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.mym-video{position:relative;aspect-ratio:16/9;width:100%;border-radius:18px;overflow:hidden;background:var(--lake);box-shadow:0 30px 60px -28px rgba(14,36,69,.6)}
+.mym-video button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.mym-video button img{width:100%;height:100%;object-fit:cover;filter:brightness(.82)}
+.mym-video .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(255,255,255,.6);animation:mymPulse 2s infinite}
+.mym-video .play::after{content:"";margin-left:7px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent var(--rust)}
+.mym-video .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-weight:600;font-size:15px}
+.mym-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@keyframes mymPulse{70%{box-shadow:0 0 0 18px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.mym-yt{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:600;font-size:14.5px;color:var(--navy);border-bottom:2px solid var(--saffron)}
+.mym-quote{margin-top:30px;padding:24px 26px;background:var(--cream);border-left:4px solid var(--sun);font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.55;color:var(--lake)}
+.mym-quote cite{display:block;margin-top:10px;font-family:var(--sans);font-style:normal;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
+/* categories */
+.mym-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mym-cat{position:relative;background:#fff;border:1px solid var(--rule);border-top:6px solid var(--c);padding:32px 28px 28px;display:flex;flex-direction:column}
+.mym-cat .no{font:600 54px/1 var(--serif);color:var(--c);opacity:.22;position:absolute;right:22px;top:18px}
+.mym-cat h3{font-size:28px;color:var(--c)}
+.mym-cat .who{margin-top:6px;font-weight:600;color:var(--navy)}
+.mym-cat .pill{align-self:flex-start;margin-top:14px;background:var(--c);color:#fff;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.mym-cat ul{list-style:none;margin-top:20px;border-top:1px solid var(--rule);padding-top:14px;font-size:15px}
+.mym-cat li{display:flex;justify-content:space-between;gap:10px;padding:5px 0}
+.mym-cat li span{color:var(--muted)}
+.mym-cat li b{color:var(--navy)}
+.mym-open{margin-top:26px;text-align:center;font-weight:600;color:var(--lake)}
+/* timeline: stepping stones across the lake */
+.mym-path{background:linear-gradient(180deg,var(--teal-2),var(--teal) 60%,#0B8681);color:#fff;position:relative;overflow:hidden}
+.mym-path::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 22px,rgba(255,255,255,.08) 22px 23px);pointer-events:none}
+.mym-path .wrap{position:relative}
+.mym-path h2,.mym-path .s-head p{color:#fff}
+.mym-path .eyebrow{color:#FFE3A8}.mym-path .eyebrow::before{background:#FFE3A8}
+.mym-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+.mym-steps::before{content:"";position:absolute;left:6%;right:6%;top:46px;border-top:3px dashed rgba(255,255,255,.45)}
+.mym-step{position:relative;text-align:center}
+.mym-step .stone{width:92px;height:92px;margin:0 auto;border-radius:50%;background:var(--cream);color:var(--lake);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 0 -2px rgba(0,0,0,.14);font-weight:700}
+.mym-step .stone b{font:700 28px/1 var(--sans)}
+.mym-step .stone small{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.mym-step.now .stone{background:var(--sun);animation:mymPulse 2s infinite}
+.mym-step .k{margin-top:18px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#FFE3A8}
+.mym-step h3{margin-top:4px;color:#fff;font-size:22px}
+.mym-step p{margin-top:8px;font-size:15px;color:rgba(255,255,255,.88);line-height:1.6}
+.mym-step .here{display:inline-block;margin-top:10px;background:var(--rust);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;padding:4px 10px;border-radius:999px}
+/* rounds */
+.mym-rounds{display:grid;grid-template-columns:1.25fr .75fr;gap:28px}
+.mym-round{background:#fff;border:1px solid var(--rule);padding:32px}
+.mym-round .k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--saffron-ink)}
+.mym-round h3{margin-top:8px;font-size:28px}
+.mym-round p{margin-top:10px;font-size:16px}
+.mym-games{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.mym-games span{padding:8px 14px;border-radius:999px;background:var(--cream);border:1px solid #F3D9A6;color:var(--lake);font-weight:600;font-size:14.5px}
+.mym-round.r2{background:var(--lake);border-color:var(--lake);color:#fff}
+.mym-round.r2 h3{color:#fff}.mym-round.r2 .k{color:#FFD27A}
+.mym-round .big{margin-top:22px;font:600 64px/1 var(--serif);color:#FFD27A}
+.mym-round .big small{font:600 16px var(--sans);color:rgba(255,255,255,.8);margin-left:6px}
+/* prepare */
+.mym-prep{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mym-prep a.pc{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);padding:30px 28px;transition:transform .25s var(--ease),box-shadow .25s}
+.mym-prep a.pc:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(14,36,69,.45)}
+.mym-prep .ic{width:52px;height:52px;border-radius:14px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:26px}
+.mym-prep h3{margin-top:18px;font-size:23px}
+.mym-prep p{margin-top:8px;font-size:15.5px;flex:1}
+.mym-prep .link{margin-top:16px}
+.mym-parts{margin-top:14px;font-size:14.5px;list-style:none}
+.mym-parts li{padding:4px 0;border-bottom:1px dashed var(--rule)}
+.mym-parts b{color:var(--navy)}
+.mym-apps{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.mym-apps span{font-size:13.5px;font-weight:700;padding:8px 12px;border:1.5px solid var(--navy);color:var(--navy);border-radius:8px}
+.mym-apps span:hover{background:var(--navy);color:#fff}
+/* rewards */
+.mym-gets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.mym-get{padding:36px 26px;background:#fff;border:1px solid var(--rule)}
+.mym-get .em{font-size:42px}
+.mym-get h3{margin-top:12px;font-size:24px}
+.mym-get p{margin-top:8px;font-size:15.5px}
+.mym-get.prize{background:linear-gradient(160deg,var(--lake),#145457);border-color:var(--lake);color:#fff}
+.mym-get.prize h3{color:#FFD27A}
+.mym-get.prize .amt{margin-top:10px;font:600 34px/1.2 var(--serif);color:#fff}
+.mym-get.prize .amt small{display:block;font:600 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#7FD6CF}
+/* posters to share */
+.mym-share{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.mym-share figure{position:relative}
+.mym-share img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;cursor:zoom-in;box-shadow:0 14px 30px -20px rgba(14,36,69,.6);transition:transform .25s var(--ease)}
+.mym-share img:hover{transform:translateY(-4px)}
+.mym-share figcaption{margin-top:10px;font-size:13.5px;color:var(--muted)}
+.mym-share figcaption a{font-weight:700;color:var(--navy)}
+.mym-sharebar{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;align-items:center}
+.btn-wa{background:#1FA855;border-color:#1FA855;color:#fff;border-radius:999px}
+.btn-wa:hover{background:#178A45;border-color:#178A45;color:#fff}
+.mym-copied{font-size:14px;color:var(--olive);font-weight:600;opacity:0;transition:opacity .3s}
+.mym-copied.on{opacity:1}
+/* faq */
+.mym-faq{max-width:880px;margin:0 auto}
+.mym-faq details{border-bottom:1px solid var(--rule)}
+.mym-faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;position:relative;font:600 20px/1.35 var(--serif);color:var(--navy)}
+.mym-faq summary::-webkit-details-marker{display:none}
+.mym-faq summary::after{content:"+";position:absolute;right:6px;top:18px;font:400 30px var(--sans);color:var(--saffron-ink);transition:transform .25s}
+.mym-faq details[open] summary::after{transform:rotate(45deg)}
+.mym-faq details p{padding:0 0 22px;font-size:16.5px;line-height:1.8;color:var(--ink)}
+.mym-faq details p a{color:var(--navy);font-weight:600;border-bottom:2px solid var(--saffron)}
+/* organisers */
+.mym-org{text-align:center}
+.mym-org .lead-org{margin-top:12px;font:600 clamp(28px,3vw,40px)/1.2 var(--serif);color:#fff}
+.mym-org .k{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#7FD6CF}
+.mym-org .k + .k,.mym-org .lead-org + .k{margin-top:34px}
+.mym-partners{display:flex;flex-wrap:wrap;justify-content:center;gap:0;margin-top:18px}
+.mym-partners div{padding:10px 28px;border-left:1px solid rgba(255,255,255,.18)}
+.mym-partners div:first-child{border-left:0}
+.mym-partners b{display:block;font-size:19px;color:#fff}
+.mym-partners span{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#7FD6CF}
+.mym-partners .us b{color:#FFD27A}
+.mym-partners .us span{color:#FFD27A}
+.mym-contact{margin-top:44px;display:inline-flex;gap:28px;flex-wrap:wrap;justify-content:center;padding:18px 28px;border:1px solid rgba(255,255,255,.2);border-radius:14px;font-size:15.5px}
+.mym-contact a{color:#FFD27A;font-weight:600}
+.mym-contact span{display:inline;font-size:15.5px;font-weight:400;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.88)}
+.mym-final{background:radial-gradient(circle at 50% 120%,#FFD27A 0,#FFE3A8 30%,var(--cream) 62%);text-align:center}
+.mym-final h2{font-size:clamp(34px,4.2vw,56px);color:var(--lake)}
+.mym-final .mym-count,.mym-final .mym-cta{justify-content:center}
+.mym-closed .mym-open-only{display:none!important}
+.mym-closed-note{display:none;margin-top:22px;font-weight:700;color:var(--rust)}
+.mym-closed .mym-closed-note{display:block}
+/* zoom */
+.mym-zoom{position:fixed;inset:0;z-index:1000;background:rgba(8,20,30,.9);display:none;align-items:center;justify-content:center;padding:24px}
+.mym-zoom.on{display:flex}
+.mym-zoom img{max-width:100%;max-height:100%;border-radius:8px}
+.mym-zoom button{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:42px;cursor:pointer;line-height:1}
+@media(max-width:980px){.mym-hero .wrap,.mym-watch,.mym-rounds{grid-template-columns:1fr}.mym-poster{max-width:360px}.mym-facts .wrap{grid-template-columns:1fr 1fr}.mym-facts div.f:nth-child(3){border-left:0;padding-left:0}.mym-cats,.mym-prep,.mym-gets{grid-template-columns:1fr}.mym-steps{grid-template-columns:1fr 1fr;row-gap:40px}.mym-steps::before{display:none}.mym-share{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.mym-count .cells div{min-width:56px}.mym-facts .wrap{grid-template-columns:1fr}.mym-facts div.f{border-left:0!important;padding-left:0}.mym-steps{grid-template-columns:1fr}.mym-partners div{border-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){.mym-video .play,.mym-step.now .stone{animation:none}}
+</style>
+</head>
+<body>
+
+
+<div class="mym" id="mym">
+<section class="mym-hero"><div class="wrap">
+    <div>
+    <div class="mym-kick rv">An international online challenge inspired by <b>Swami Vivekananda</b></div>
+    <h1 class="mym-title rv" style="--d:.08s"><span class="m1">MIND</span><span class="yr">your</span><span class="m2">MIND</span><span class="y27">— 2027 —</span></h1>
+    <p class="mym-tag rv" style="--d:.14s">Mastering the Mind, The Vivekananda Way</p>
+    <div class="mym-tags rv" style="--d:.18s"><span>#ThinkStrong</span><span>#WeAreGenV</span></div>
+    <div class="mym-count mym-open-only rv" style="--d:.22s"><span class="lbl">Registrations<br>close in</span><div class="cells" data-mymcount><div><b>--</b><span>Days</span></div><div><b>--</b><span>Hours</span></div><div><b>--</b><span>Mins</span></div><div><b>--</b><span>Secs</span></div></div></div>
+    <div class="mym-cta rv" style="--d:.26s"><a class="btn btn-mym mym-open-only" href="https://rkmm.link/mym2027f" target="_blank" rel="noopener">Register now <span class="ar">↗</span></a><a class="btn btn-ghost" href="#mym-path">See the challenge path <span class="ar">↓</span></a></div>
+    <p class="mym-closed-note">Registrations for Mind your Mind 2027 are now closed.</p>
+  </div>
+  <div class="mym-poster rv" style="--d:.12s"><img id="mym-poster-img" src="mym2027-poster.jpg" data-zoom alt="Mind your Mind 2027 poster: prize money ₹1.5 Lakh in India and $1500 in the USA, open to all from 13 years, registrations close 22 January 2027, organized by Sri Ramakrishna Math Chennai with Ramakrishna Mission Gurugram, Mumbai, Advaita Ashrama Mayavati, Ramakrishna Math Rajkot and Vedanta Society New York"></div>
+</div></section>
+<div class="mym-lake" aria-hidden="true"></div>
+<section class="mym-facts"><div class="wrap">
+  <div class="f rv"><span>Total prize money</span><b>₹1.5 Lakh · $1,500</b><small>India challenge · USA challenge</small></div>
+  <div class="f rv" style="--d:.06s"><span>Who can join</span><b>13 years and above</b><small>Students, college students and adults</small></div>
+  <div class="f rv" style="--d:.12s"><span>Where</span><b>Fully online</b><small>Open across India and the USA</small></div>
+  <div class="f rv" style="--d:.18s"><span>Last date to register</span><b>22 January 2027</b><small>Round 1 on 31 January</small></div>
+</div></section>
+
+<section class="sec"><div class="wrap mym-watch">
+  <div class="rv"><div class="mym-video" id="mym-video"><button type="button" aria-label="Play the Mind your Mind 2027 video"><img src="https://i.ytimg.com/vi/CjL7EF5M-Ck/maxresdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="cap">Watch: Mind your Mind 2027</span></button></div>
+    <div style="display:flex;gap:26px;flex-wrap:wrap"><a class="mym-yt" href="https://www.youtube.com/watch?v=CjL7EF5M-Ck" target="_blank" rel="noopener">Watch on YouTube ↗</a><a class="mym-yt" href="https://www.youtube.com/shorts/umKA2YqP5lo" target="_blank" rel="noopener">Watch the short ↗</a></div></div>
+  <div class="rv" style="--d:.1s"><div class="eyebrow">Why this challenge</div>
+    <h2 style="font-size:clamp(32px,3.6vw,48px);margin-top:16px">The mind can be our best friend, <em>once we learn to train it</em></h2>
+    <div class="prose" style="margin-top:18px"><p>Swami Vivekananda taught that the power of the mind grows when it is gathered and focused, and that anyone can learn to do this. Mind your Mind 2027 invites young people and adults to explore his ideas on training and strengthening the mind, through study, play and reflection.</p><p>Ramakrishna Mission, Gurugram, the home of VIVA and Vivek Marg, is proud to be a collaborating centre for this challenge, organized by Sri Ramakrishna Math, Chennai. The challenge aims to inspire “Gen V”: a Vedantic generation inspired by the ideals of Vivekananda.</p></div>
+    <blockquote class="mym-quote">“We are what our thoughts have made us; so take care about what you think. Words are secondary. Thoughts live; they travel far.”<cite>Swami Vivekananda</cite></blockquote></div>
+</div></section>
+
+<section class="sec mist"><div class="wrap">
+  <div class="s-head"><div><div class="eyebrow rv">Who can join</div><h2 class="rv" style="--d:.06s">Three minds, <em>one challenge</em></h2></div><p class="rv" style="--d:.1s">Find your category. Each has its own study material and its own questions, so everyone competes with people at the same stage.</p></div>
+  <div class="mym-cats">
+    <div class="mym-cat rv" style="--c:#0E3D3F"><span class="no">01</span><h3>Young Minds</h3><div class="who">School Students</div><span class="pill">8th – 12th Grade</span><ul><li><span>Study material</span><b>Parts 1 &amp; 2</b></li><li><span>Fee in India</span><b>₹50</b></li><li><span>Fee in the USA</span><b>US $5</b></li></ul></div>
+    <div class="mym-cat rv" style="--c:#4F7A2A;--d:.06s"><span class="no">02</span><h3>Rising Minds</h3><div class="who">College Students (Undergraduates)</div><span class="pill">1st – 5th year</span><ul><li><span>Study material</span><b>Parts 1, 2 &amp; 3</b></li><li><span>Fee in India</span><b>₹100</b></li><li><span>Fee in the USA</span><b>US $5</b></li></ul></div>
+    <div class="mym-cat rv" style="--c:#B5450B;--d:.12s"><span class="no">03</span><h3>Seasoned Minds</h3><div class="who">Postgraduates / Professionals / Others</div><span class="pill">Teachers welcome</span><ul><li><span>Study material</span><b>Parts 1 to 4</b></li><li><span>Fee in India</span><b>₹200</b></li><li><span>Fee in the USA</span><b>US $5</b></li></ul></div>
+  </div>
+  <p class="mym-open rv">Open to all participants across India and the United States.</p>
+</div></section>
+
+<section class="sec mym-path" id="mym-path"><div class="wrap">
+  <div class="s-head"><div><div class="eyebrow rv">Timeline</div><h2 class="rv" style="--d:.06s">The challenge path</h2></div><p class="rv" style="--d:.1s">Four steps across the lake, from registration to the prizes.</p></div>
+  <div class="mym-steps">
+    <div class="mym-step rv" data-end="2027-01-22"><div class="stone"><b>22</b><small>Jan</small></div><div class="k">Step 1</div><h3>Registrations close</h3><p>Last day to register for the challenge.</p></div>
+    <div class="mym-step rv" style="--d:.06s" data-end="2027-01-31"><div class="stone"><b>31</b><small>Jan</small></div><div class="k">Step 2</div><h3>Round 1</h3><p>Online qualifying round: questions in game formats, based on the study material for your category.</p></div>
+    <div class="mym-step rv" style="--d:.12s" data-end="2027-02-07"><div class="stone"><b>6–7</b><small>Feb</small></div><div class="k">Step 3</div><h3>Round 2</h3><p>A short online panel interview, about 10 minutes, for participants selected from Round 1.</p></div>
+    <div class="mym-step rv" style="--d:.18s" data-end="2027-02-14"><div class="stone"><b>14</b><small>Feb</small></div><div class="k">Step 4</div><h3>Prize distribution</h3><p>Prizes are given to the winners at an online ceremony during Vivekananda Navaratri.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="s-head"><div><div class="eyebrow rv">What’s the challenge?</div><h2 class="rv" style="--d:.06s">Two rounds, <em>both online</em></h2></div><p class="rv" style="--d:.1s">Rounds cannot be rescheduled or retaken, so please mark the dates now.</p></div>
+  <div class="mym-rounds">
+    <div class="mym-round rv"><span class="k">Round 1 · The Qualifying Round · 31 January 2027</span><h3>Play your way through the ideas</h3><p>Questions based on the study material for your category, in engaging, interactive game formats:</p><div class="mym-games"><span>Word Guess</span><span>Crossword</span><span>Rapid Fire</span><span>Connect</span><span>Picture Puzzle</span><span>What Happens Next?</span><span>What Would You Do?</span><span>Complete the Quote</span><span>Real or Viral?</span><span>Story Sequencing</span><span>Match the Analogy</span><span>Focus Flash</span></div></div>
+    <div class="mym-round r2 rv" style="--d:.08s"><span class="k">Round 2 · The Final Round · 6 &amp; 7 February 2027</span><h3>A conversation with the panel</h3><p>Participants shortlisted from Round 1 meet an online panel for a short interview. Each person gets their own slot.</p><div class="big">10<small>minutes, about</small></div></div>
+  </div>
+</div></section>
+
+<section class="sec mist" id="mym-prepare"><div class="wrap">
+  <div class="s-head"><div><div class="eyebrow rv">Prepare</div><h2 class="rv" style="--d:.06s">Read, practise, <em>ask</em></h2></div><p class="rv" style="--d:.1s">Everything you need to get ready is free and online.</p></div>
+  <div class="mym-prep">
+    <a class="pc rv" href="https://pl.vedanta.guru/mym2027#r" target="_blank" rel="noopener"><span class="ic">📖</span><h3>Study Material</h3><p>Read the parts set for your category.</p><ul class="mym-parts"><li><b>Young Minds:</b> Parts 1 &amp; 2</li><li><b>Rising Minds:</b> Parts 1, 2 &amp; 3</li><li><b>Seasoned Minds:</b> Parts 1 to 4</li></ul><span class="link">Open the study material ↗</span></a>
+    <a class="pc rv" style="--d:.06s" href="https://pl.vedanta.guru/mym2027#q" target="_blank" rel="noopener"><span class="ic">🧩</span><h3>Sample Questions</h3><p>Try each kind of game before the real round, so nothing on 31 January feels new.</p><span class="link">Try the sample questions ↗</span></a>
+    <div class="pc rv mym-app" style="--d:.12s;display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);padding:30px 28px"><span class="ic">💬</span><h3>Ramakrishna Vivekananda AI app</h3><p>Ask the app’s iLLaM chatbot your questions on the mind and its control, as taught by Swami Vivekananda.</p><div class="mym-apps"><a href="https://ask.rkmm.ai/" target="_blank" rel="noopener"><span>Open on the web</span></a><a href="https://play.google.com/store/apps/details?id=app.ramakrishnavivekanandaai.android" target="_blank" rel="noopener"><span>Google Play</span></a><a href="https://apps.apple.com/in/app/ramakrishna-vivekananda-ai/id6822702488" target="_blank" rel="noopener"><span>App Store</span></a></div></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="s-head"><div><div class="eyebrow rv">What you get</div><h2 class="rv" style="--d:.06s">Every participant <em>takes something home</em></h2></div></div>
+  <div class="mym-gets">
+    <div class="mym-get rv"><div class="em">📜</div><h3>E-Certificate</h3><p>Everyone who takes part in Round 1 gets an e-certificate of participation.</p></div>
+    <div class="mym-get rv" style="--d:.06s"><div class="em">🌅</div><h3>Gen V Sticker</h3><p>A printed #WeAreGenV sticker, sent to you by post.</p></div>
+    <div class="mym-get prize rv" style="--d:.12s"><div class="em">🏆</div><h3>Prizes for the winners</h3><div class="amt"><small>India</small>₹1.5 Lakh</div><div class="amt"><small>USA</small>US $1,500</div><p style="color:rgba(255,255,255,.8)">Total prize pool, shared among the winners.</p></div>
+  </div>
+</div></section>
+
+<section class="sec mist"><div class="wrap">
+  <div class="s-head"><div><div class="eyebrow rv">Spread the word</div><h2 class="rv" style="--d:.06s">Share with your <em>school, college and friends</em></h2></div><p class="rv" style="--d:.1s">Tap a poster to see it full size, or save it to share on WhatsApp, Facebook, Instagram or X.</p></div>
+  <div class="mym-share"><figure class="rv" style="--d:0.00s"><img id="mym-slide-1" src="mym2027-slide-1.jpg" data-zoom alt="Mind your Mind 2027: total prize money ₹1.5 Lakh in India and US $1,500 in the USA" loading="lazy"><figcaption>Poster 1 of 4 · <a href="#" data-save="mym-slide-1" download="MYM2027-poster-1.jpg">Save</a></figcaption></figure><figure class="rv" style="--d:0.06s"><img id="mym-slide-2" src="mym2027-slide-2.jpg" data-zoom alt="Who can join: Young Minds, Rising Minds and Seasoned Minds" loading="lazy"><figcaption>Poster 2 of 4 · <a href="#" data-save="mym-slide-2" download="MYM2027-poster-2.jpg">Save</a></figcaption></figure><figure class="rv" style="--d:0.12s"><img id="mym-slide-3" src="mym2027-slide-3.jpg" data-zoom alt="Registrations close on 22 January 2027; apply at rkmm.link/mym2027" loading="lazy"><figcaption>Poster 3 of 4 · <a href="#" data-save="mym-slide-3" download="MYM2027-poster-3.jpg">Save</a></figcaption></figure><figure class="rv" style="--d:0.18s"><img id="mym-slide-4" src="mym2027-slide-4.jpg" data-zoom alt="Organized by Sri Ramakrishna Math, Chennai, with Ramakrishna Mission Gurugram and others" loading="lazy"><figcaption>Poster 4 of 4 · <a href="#" data-save="mym-slide-4" download="MYM2027-poster-4.jpg">Save</a></figcaption></figure></div>
+  <div class="mym-sharebar rv"><a class="btn btn-wa" href="https://wa.me/?text=Mind%20your%20Mind%202027%3A%20an%20international%20online%20challenge%20inspired%20by%20Swami%20Vivekananda.%20Prizes%20worth%20%E2%82%B91.5%20Lakh.%20For%20students%20(8th%20grade%20up)%2C%20college%20students%20and%20adults.%20Registrations%20close%2022%20January%202027.%0Ahttps%3A%2F%2Fvivekmarg.org%2F%23mind-your-mind-2027" target="_blank" rel="noopener">Share on WhatsApp <span class="ar">↗</span></a><a class="btn" href="#" data-save="mym-poster-img" download="MYM2027-WhatsApp-poster.jpg">Save the WhatsApp poster</a><button class="btn" type="button" id="mym-copy">Copy page link</button><span class="mym-copied" id="mym-copied">Link copied</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="s-head" style="justify-content:center;text-align:center"><div><div class="eyebrow rv">FAQ</div><h2 class="rv" style="--d:.06s">Frequently asked <em>questions</em></h2></div></div>
+  <div class="mym-faq"><details class="rv" open><summary>What is this event about?</summary><p>“Mind your Mind, the Vivekananda way” (MYM 2027) is an international online challenge inspired by Swami Vivekananda. It invites school students, college students and adults in India and the USA to explore his ideas on training and strengthening the mind. It aims to inspire “Gen V”: a Vedantic generation inspired by the ideals of Vivekananda.</p></details><details class="rv"><summary>How many rounds are there?</summary><p>Two, and both are online. Round 1 (the qualifying round) is on 31 January 2027 and is open to every registered participant. Those shortlisted from Round 1 go on to Round 2, a short online panel interview of about 10 minutes, held on 6 and 7 February 2027. Each shortlisted participant gets their own interview slot.</p></details><details class="rv"><summary>What kind of questions come in Round 1?</summary><p>Questions based on the study material for your category, in game formats such as Word Guess, Crossword, Rapid Fire, Connect, Picture Puzzle, What Happens Next?, What Would You Do?, Complete the Quote, Real or Viral?, Story Sequencing, Match the Analogy and Focus Flash.</p></details><details class="rv"><summary>How do I prepare?</summary><p>Young Minds read Parts 1 and 2 of the study material, Rising Minds Parts 1, 2 and 3, and Seasoned Minds Parts 1 to 4. The <a href="https://pl.vedanta.guru/mym2027#q" target="_blank" rel="noopener">sample questions</a> let you try each kind of game beforehand.</p></details><details class="rv"><summary>Who can take part, and which category am I in?</summary><p>Anyone living in India or the USA, aged 13 or above. Young Minds: school students in 8th to 12th grade. Rising Minds: undergraduate college students in their 1st to 5th year. Seasoned Minds: postgraduates, professionals (teachers included) and everyone else.</p></details><details class="rv"><summary>Is there a registration fee?</summary><p>In India: ₹50 for Young Minds, ₹100 for Rising Minds and ₹200 for Seasoned Minds. In the USA: US $5 for every category. You can pay by any method offered on the registration form, and you will get a confirmation by email.</p></details><details class="rv"><summary>What if I miss a round?</summary><p>Rounds cannot be rescheduled or retaken. If you miss a round, you cannot take part in the rest of the challenge.</p></details><details class="rv"><summary>What does every participant get?</summary><p>Everyone who takes part in Round 1 gets an e-certificate of participation and a printed Gen V sticker, sent by post.</p></details><details class="rv"><summary>What are the prizes, and when are they given?</summary><p>A total prize pool of ₹1.5 Lakh in India and US $1,500 in the USA, shared among the winners. Prizes are given away on 14 February 2027, during Vivekananda Navaratri, at an online ceremony.</p></details></div>
+</div></section>
+
+<section class="sec mym-facts mym-org" style="padding:96px 0"><div class="wrap" style="display:block;border:0">
+  <div class="k rv">Organized by</div>
+  <div class="lead-org rv">Sri Ramakrishna Math, Chennai</div>
+  <div class="k rv">In collaboration with</div>
+  <div class="mym-partners rv"><div class="us"><b>Ramakrishna Mission</b><span>Gurugram</span></div><div><b>Ramakrishna Mission</b><span>Mumbai</span></div><div><b>Advaita Ashrama</b><span>Mayavati</span></div><div><b>Ramakrishna Math</b><span>Rajkot</span></div><div><b>Vedanta Society</b><span>New York</span></div></div>
+  <div class="mym-contact rv"><span>Questions? Email <a href="mailto:events@chennaimath.org">events@chennaimath.org</a></span><span>WhatsApp messages only (no calls): <a href="https://wa.me/919080405167" target="_blank" rel="noopener">+91 90804 05167</a></span></div>
+</div></section>
+
+<section class="sec mym-final"><div class="wrap">
+  <div class="eyebrow rv">Your journey begins here</div>
+  <h2 class="rv" style="--d:.06s;margin-top:16px">Take the challenge. <em>Transform yourself.</em></h2>
+  <div class="mym-count mym-open-only rv" style="--d:.1s"><span class="lbl">Registrations<br>close in</span><div class="cells" data-mymcount><div><b>--</b><span>Days</span></div><div><b>--</b><span>Hours</span></div><div><b>--</b><span>Mins</span></div><div><b>--</b><span>Secs</span></div></div></div>
+  <div class="mym-cta rv" style="--d:.14s"><a class="btn btn-mym mym-open-only" href="https://rkmm.link/mym2027f" target="_blank" rel="noopener">Register now <span class="ar">↗</span></a><a class="btn btn-ghost" href="https://rkmm.ai/mym2027/" target="_blank" rel="noopener">Official challenge page <span class="ar">↗</span></a></div>
+  <p class="mym-closed-note">Registrations are now closed. Thank you to everyone who took part.</p>
+</div></section>
+<div class="mym-zoom" id="mym-zoom" role="dialog" aria-label="Poster at full size"><button type="button" aria-label="Close">×</button><img alt=""></div>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('mym');if(!root)return;
+  var close=new Date('2027-01-22T23:59:59+05:30').getTime();
+  /* countdown; after the last date the Register buttons hide and a note shows */
+  var boxes=root.querySelectorAll('[data-mymcount]');
+  function tick(){var s=Math.floor((close-Date.now())/1000);if(s<=0){root.classList.add('mym-closed');return false}
+    var v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+    boxes.forEach(function(b){b.querySelectorAll('b').forEach(function(x,i){x.textContent=(i&&v[i]<10?'0':'')+v[i]})});return true}
+  if(tick()){var t=setInterval(function(){if(!tick())clearInterval(t)},1000)}
+  /* "you are here" on the current step of the path */
+  var d=new Date(),today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  var steps=root.querySelectorAll('.mym-step');
+  for(var i=0;i<steps.length;i++){if(today<=steps[i].getAttribute('data-end')){steps[i].classList.add('now');steps[i].insertAdjacentHTML('beforeend','<span class="here">YOU ARE HERE</span>');break}}
+  /* video: load YouTube only when tapped */
+  var v=document.getElementById('mym-video');
+  v.querySelector('button').addEventListener('click',function(){v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/CjL7EF5M-Ck?autoplay=1&rel=0&playsinline=1" title="Mind your Mind 2027" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'});
+  /* posters full size */
+  var z=document.getElementById('mym-zoom'),zi=z.querySelector('img');
+  root.querySelectorAll('[data-zoom]').forEach(function(im){im.addEventListener('click',function(){zi.src=im.src;zi.alt=im.alt;z.classList.add('on')})});
+  z.addEventListener('click',function(e){if(e.target!==zi)z.classList.remove('on')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')z.classList.remove('on')});
+  /* Save links take the picture from the image on the page (keeps each image in the page once) */
+  root.querySelectorAll('[data-save]').forEach(function(a){var im=document.getElementById(a.getAttribute('data-save'));if(im)a.href=im.src});
+  /* copy link */
+  var c=document.getElementById('mym-copy'),ok=document.getElementById('mym-copied');
+  c.addEventListener('click',function(){var u='https://vivekmarg.org/#mind-your-mind-2027';(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){ok.classList.add('on');setTimeout(function(){ok.classList.remove('on')},2200)},function(){prompt('Copy this link:',u)})});
+})();
+</script>
+<script>
+(function(){
+  var inFrame=window.parent&&window.parent!==window;if(inFrame)document.documentElement.classList.add('in-frame');
+  function frameTop(){try{return window.frameElement.getBoundingClientRect().top+window.parent.scrollY}catch(e){return 0}}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();if(!inFrame){t.scrollIntoView({behavior:'smooth'});return}try{window.parent.scrollTo({top:frameTop()+t.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'})}catch(err){}});
+  var z=document.getElementById('mym-zoom');
+  if(z&&inFrame){new MutationObserver(function(){if(!z.classList.contains('on'))return;try{var p=window.parent,nv=p.document.querySelector('nav'),nh=nv?nv.getBoundingClientRect().bottom:0,top=p.scrollY-frameTop()+Math.max(0,nh);z.style.position='absolute';z.style.top=Math.max(0,top)+'px';z.style.bottom='auto';z.style.height=(p.innerHeight-Math.max(0,nh))+'px'}catch(err){}}).observe(z,{attributes:true,attributeFilter:['class']})}
+  /* show everything at once (scroll reveal does not work inside a full-height frame) */
+  document.querySelectorAll('.rv').forEach(function(el){el.style.opacity=1;el.style.transform='none'});
+})();
+</script>
+</body>
+</html>
